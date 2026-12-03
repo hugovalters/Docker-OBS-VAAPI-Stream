@@ -1,0 +1,7 @@
+# Keep media, OBS config and secrets out of the OBS image build
+.git
+.env
+config/
+config2/
+dj/
+*.md

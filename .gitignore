@@ -1,0 +1,29 @@
+# Secrets: web password, OBS profile with the stream key
+.env
+config/
+config2/
+
+# Your media and files written by the DJ bot
+dj/music/
+dj/video/
+dj/text/
+dj/current_audio.mp3
+dj/current_video.mp4
+*.tmp
+
+# Media and backups anywhere else
+*.mp4
+*.mp3
+*.wav
+*.flac
+*.m4a
+*.ogg
+*.mov
+*.mkv
+*.tgz
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+__pycache__/

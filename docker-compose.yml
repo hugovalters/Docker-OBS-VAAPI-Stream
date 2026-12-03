@@ -1,0 +1,45 @@
+name: valtersit-stream
+
+services:
+  valtersit-obs:
+    build: .
+    image: valtersit-obs:v1.3
+    container_name: valtersit-obs
+    restart: unless-stopped
+    environment:
+      - PUID=${PUID:-1000}
+      - PGID=${PGID:-1000}
+      - TZ=${TZ:-Europe/Riga}
+      - CUSTOM_USER=${WEB_USER}
+      - PASSWORD=${WEB_PASSWORD}
+      - CUSTOM_RES=1280x720
+      - LIBVA_DRIVER_NAME=iHD
+      - DBUS_SESSION_BUS_ADDRESS=/dev/null
+      - DBUS_SYSTEM_BUS_ADDRESS=/dev/null
+    volumes:
+      - ${STREAM_DIR:-/mnt/storage/valtersit-stream}/config:/config:rw
+      - ${STREAM_DIR:-/mnt/storage/valtersit-stream}:/opt/valtersit-stream:rw
+    ports:
+      - "3020:3000"   # web desktop (HTTP)
+      - "3021:3001"   # web desktop (HTTPS) - use this one
+    devices:
+      - /dev/dri:/dev/dri
+    # GIDs differ between machines, so they come from .env (getent group video/render)
+    group_add:
+      - "${VIDEO_GID}"
+      - "${RENDER_GID}"
+    shm_size: "4gb"
+    command: >
+      bash -c "sleep 1 && sudo -u abc DISPLAY=:1 obs --startstreaming"
+
+  valtersit-dj:
+    build: ./dj
+    image: valtersit-dj:v1
+    container_name: valtersit-dj
+    restart: unless-stopped
+    depends_on:
+      - valtersit-obs
+    volumes:
+      - ${STREAM_DIR:-/mnt/storage/valtersit-stream}:/opt/valtersit-stream:rw
+    environment:
+      - TZ=${TZ:-Europe/Riga}

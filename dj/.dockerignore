@@ -1,0 +1,7 @@
+# Only the script is needed in the image, media stays on the host
+music/
+video/
+text/
+current_audio.mp3
+current_video.mp4
+*.tmp
