@@ -5,15 +5,17 @@
 [![Docker Compose](https://img.shields.io/badge/Docker-Compose%20v2-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
 [![Intel Quick Sync](https://img.shields.io/badge/Intel-Quick%20Sync%20%2F%20VAAPI-0071C5?logo=intel&logoColor=white)](https://github.com/intel/media-driver)
 [![Ubuntu 26.04](https://img.shields.io/badge/Ubuntu-26.04%20LTS-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com/server)
+[![Listed on ValtersIT IT Projects](https://www.valtersit.com/it-projects/badge.svg)](https://www.valtersit.com/it-projects/)
+
 
 Run a **24/7 YouTube live stream** from a low-power **Zima** single-board server with an Intel Alder Lake-N CPU. **OBS Studio runs in a Docker container** that you control from the browser, video is encoded by the **integrated Intel GPU through VAAPI (Quick Sync)**, and a small **DJ bot** rotates music, background video and on-screen text on its own. No monitor, no desktop install, no manual track switching.
 
-> **Full step-by-step guide:** [valtersit.com/blog/BLOG-POST-SLUG](https://valtersit.com/blog/BLOG-POST-SLUG) *(coming soon)*
-> **Video walkthrough:** [YouTube](https://www.youtube.com/watch?v=VIDEO_ID) *(coming soon)*
+> **Full step-by-step guide:** [valtersit.com/guides/zima/zimaboard-2-obs-vaapi-247-streaming-server-docker/](https://www.valtersit.com/guides/zima/zimaboard-2-obs-vaapi-247-streaming-server-docker/)
+> **Video walkthrough:** [YouTube](https://youtu.be/f9yFd9LlBCA)
 
 > **Want a Zima for this build?** Get an exclusive deal price at [valtersit.com/deals/zima](https://www.valtersit.com/deals/zima/).
 
-[![Watch the video](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+[![Watch the video](https://i9.ytimg.com/vi/f9yFd9LlBCA/mqdefault_custom_2.jpg?v=6b1188e6&sqp=CLCtxtgG&rs=AOn4CLAY89UGQx9ajegTCTdVseZdBonm4A)](https://youtu.be/f9yFd9LlBCA)
 
 ---
 
@@ -332,20 +334,19 @@ Copying a multi-gigabyte video on every switch wears out eMMC storage and keeps 
 
 ## Links
 
-- Full guide: [valtersit.com/blog/BLOG-POST-SLUG](https://valtersit.com/blog/BLOG-POST-SLUG) *(coming soon)*
-- Video: [youtube.com/watch?v=VIDEO_ID](https://www.youtube.com/watch?v=VIDEO_ID) *(coming soon)*
-- Website: [valtersit.com](https://valtersit.com)
+- Full guide: [https://www.valtersit.com/guides/zima/zimaboard-2-obs-vaapi-247-streaming-server-docker/](https://www.valtersit.com/guides/zima/zimaboard-2-obs-vaapi-247-streaming-server-docker/)
+- Video: [https://youtu.be/f9yFd9LlBCA](https://youtu.be/f9yFd9LlBCA)
+- Website: [www.valtersit.com](https://www.valtersit.com)
 - Zima deal: [valtersit.com/deals/zima](https://www.valtersit.com/deals/zima/)
-- YouTube: [YOUTUBE_CHANNEL_URL](YOUTUBE_CHANNEL_URL)
+- YouTube: [https://www.youtube.com/@hugovalters](https://www.youtube.com/@hugovalters)
 - X: [@hugovalters](https://x.com/hugovalters)
 - LinkedIn: [Hugo Valters](https://www.linkedin.com/in/hugo-valters/)
-- Telegram: [@Hvalters](https://t.me/Hvalters)
 - GitLab: [hugovalters](https://gitlab.com/hugovalters)
 
 Issues and merge requests are welcome.
 
 ## License
 
-[MIT](LICENSE) © 2026 Hugo Valters (ValtersIT).
+[MIT](LICENSE) © 2026 Hugo Valters (ValtersIT). * Valters Capital, SIA - www.valtersit.com
 
 The built image contains OBS Studio and third-party plugins, which are distributed under their own licenses (GPL). This repository only contains the build files and the DJ bot.
