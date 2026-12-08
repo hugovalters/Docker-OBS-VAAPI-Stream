@@ -17,8 +17,8 @@ services:
       - DBUS_SESSION_BUS_ADDRESS=/dev/null
       - DBUS_SYSTEM_BUS_ADDRESS=/dev/null
     volumes:
-      - ${STREAM_DIR:-/mnt/storage/valtersit-stream}/config:/config:rw
-      - ${STREAM_DIR:-/mnt/storage/valtersit-stream}:/opt/valtersit-stream:rw
+      - ${STREAM_DIR:-/mnt/valtersit-stream}/config:/config:rw
+      - ${STREAM_DIR:-/mnt/valtersit-stream}:/opt/valtersit-stream:rw
     ports:
       - "3020:3000"   # web desktop (HTTP)
       - "3021:3001"   # web desktop (HTTPS) - use this one
@@ -40,6 +40,6 @@ services:
     depends_on:
       - valtersit-obs
     volumes:
-      - ${STREAM_DIR:-/mnt/storage/valtersit-stream}:/opt/valtersit-stream:rw
+      - ${STREAM_DIR:-/mnt/valtersit-stream}:/opt/valtersit-stream:rw
     environment:
       - TZ=${TZ:-Europe/Riga}
